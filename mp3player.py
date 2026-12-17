@@ -1,34 +1,41 @@
-import time
 import pygame
 import tkinter as tk
 from PIL import Image, ImageTk
 pygame.mixer.init()
 poop = tk.Tk()
 playlist = {"chaos construct": "chaos_construct.mp3",
-           "animals": "animals.mp3",
+           "doki doki forever": "ddlc.mp3",
             "kahoot lobby music": "Lobby_Music.mp3",
-            "uptown funk": "Uptown_Funk.mp3",
+            "in hell we live lament": "in hell we live lament.mp3",
             "seven nation army": "seven nation army.mp3",
-            "dance the night": "dance the night.mp3"
+            "dance the night": "dance the night.mp3",
+            "megalovania": "MEGALOVANIA.mp3",
+            "finale": "finale.mp3",
+            "satisfied": "satisfied.mp3",
+            "my shot": "my shot.mp3"
 }
 art_library = {"chaos construct": "chaos_construct.jpg",
-               "animals": "animals.jpg",
+               "doki doki forever": "ddlc.jpg",
                "kahoot lobby music": "kahoot.png",
-               "uptown funk": "uptown_funk.png",
+               "in hell we live lament": "in hell we live lament.jpg",
                "seven nation army": "seven nation army.jpg",
-               "dance the night": "dance the night.png"
+               "dance the night": "dance the night.png",
+               "megalovania": "megalovania.jpg",
+               "finale": "finale.jpg",
+               "satisfied": "satisfied.jpg",
+               "my shot": "my shot.jpg"
 }
 poop.title("cherie's mp3 player")
 poop.geometry("1000x800")
-poop.configure(bg="#9b2525")
-tk.Label(poop, text="what song do you wanna play", bg="#cc6969", font=("Helvetica")).pack(pady=10)
+poop.configure(bg="#6a9c48")
+tk.Label(poop, text="what song do you wanna play", bg="#aec799", font=("Helvetica")).pack(pady=10)
 list_frame = tk.Frame(poop)
 list_frame.pack(pady=15, padx=20, fill=tk.BOTH, expand=True)
 playlist_box = tk.Listbox(
     list_frame,
-    bg="#cf6b6b",
-    fg="#420303",
-    selectbackground="#b83939",
+    bg="#a6bb8e",
+    fg="#141B11",
+    selectbackground="#8eb462",
     font=("Helvetica", 12)
 )
 playlist_box.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
@@ -37,7 +44,7 @@ for title in playlist.keys():
 song_search = tk.Entry(poop, font=("Helvetica", 14))
 song_search.pack(pady=10)
 song = ""
-art_label = tk.Label(poop, bg="#9b2525")
+art_label = tk.Label(poop, bg="#7ba758")
 art_label.pack(pady=10)
 queue = []
 def check_songs():
@@ -79,6 +86,6 @@ quit_button = tk.Button(poop, text="quit", command=quit, font=("Helvetica", 14))
 quit_button.pack(pady=10)
 poop.mainloop()
 pygame.init()
-art_label = tk.Label(poop, "#9b2525")
+art_label = tk.Label(poop, "#98c078")
 art_label.pack(pady=10)
 pygame.quit()
